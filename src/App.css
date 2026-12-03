@@ -115,7 +115,7 @@
 
 /* Footer */
 .footer { padding: 56px 0 24px; background: var(--ink); color: #cfc8c2; }
-.footer-inner { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 32px; }
+.footer-inner { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 32px; }
 .footer .logo { color: #fff; margin-bottom: 10px; }
 .footer .logo-img { mix-blend-mode: normal; }
 .footer-inner div { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
